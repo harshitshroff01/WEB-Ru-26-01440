@@ -1,8 +1,0 @@
-* { box-sizing: border-box; }
-body { margin: 0; padding: 20px; font-family: Arial, sans-serif; background: #fbf1ec; color: #2b1a12; }
-h1, h2 { color: #8a4a31; }
-
-main { max-width: 450px; margin: auto; padding: 20px; background: #fff; border-top: 6px solid #D28464; border-radius: 10px; }
-label { display: block; margin-top: 12px; }
-input:not([type="checkbox"]), select { width: 100%; padding: 8px; margin-top: 4px; }
-button { margin-top: 16px; padding: 10px 20px; border: 0; border-radius: 6px; background: #D28464; cursor: pointer; }
