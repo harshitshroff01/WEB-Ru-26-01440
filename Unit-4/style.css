@@ -1,7 +1,0 @@
-* { box-sizing: border-box; }
-body { margin: 0; padding: 20px; font-family: Arial, sans-serif; background: #fbf1ec; color: #2b1a12; }
-h1, h2 { color: #8a4a31; }
-
-main { max-width: 340px; margin: 40px auto; padding: 20px; text-align: center; background: #fff; border: 3px solid #D28464; border-radius: 12px; }
-input { width: 100%; padding: 10px; margin-bottom: 10px; }
-button { width: 60px; padding: 10px; font-size: 20px; border: 0; border-radius: 6px; background: #D28464; cursor: pointer; }
