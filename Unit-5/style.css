@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 20px; font-family: Arial, sans-serif; background: #fbf1ec; color: #2b1a12; }
+h1, h2 { color: #8a4a31; }
+
+html { scroll-behavior: smooth; }
+header { text-align: center; padding: 20px; background: #D28464; border-radius: 12px; }
+header h1 { color: #2b1a12; }
+header img { width: 130px; height: 130px; border-radius: 50%; object-fit: cover; object-position: top; }
+nav a { margin: 0 8px; color: #2b1a12; font-weight: bold; }
+section { max-width: 700px; margin: 20px auto; padding: 16px; background: #fff; border-left: 6px solid #D28464; }
